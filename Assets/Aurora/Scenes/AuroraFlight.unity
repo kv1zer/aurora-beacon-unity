@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 2005691081}
   - component: {fileID: 2005691080}
   m_Layer: 0
-  m_Name: Aurora / Futurift Flight
+  m_Name: Aurora / Flight Controller
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
