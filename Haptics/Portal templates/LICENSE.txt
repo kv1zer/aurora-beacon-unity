@@ -1,0 +1,6 @@
+License
+
+Use of bHaptics SDK is subject to the bHaptics SDK agreement (https://bhaptics.gitbook.io/license-sdk/).
+
+Copyright bHaptics Inc. All rights reserved.
+Source: https://github.com/bhaptics/haptic-library/tree/master/samples/csharp/src/TestApp

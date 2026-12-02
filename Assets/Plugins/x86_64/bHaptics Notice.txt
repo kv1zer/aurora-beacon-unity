@@ -1,0 +1,3 @@
+Copyright bHaptics Inc. All rights reserved.
+Windows x64 SDK binary from https://github.com/bhaptics/tact-csharp2
+Use is subject to the bHaptics SDK agreement https://bhaptics.gitbook.io/license-sdk/
